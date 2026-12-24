@@ -1,0 +1,135 @@
+.inspector {
+  --pad: clamp(14px, 1.5vw, 30px);
+  min-height: 0;
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(140px, 1fr) auto;
+  font-size: clamp(14px, 1.2vw, 17px);
+}
+
+.toolbar,
+.steps {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.45em;
+}
+
+.toolbar {
+  padding: 0.35em var(--pad);
+  border-bottom: 1px solid var(--rule);
+}
+
+.toolbar button {
+  min-height: 44px;
+  font-weight: 510;
+}
+
+.toolbar .provider {
+  color: var(--box-ink);
+}
+
+.steps {
+  flex: none;
+  color: var(--dim);
+  font-variant-numeric: tabular-nums;
+}
+
+.steps button {
+  color: var(--link);
+}
+
+.steps button:enabled:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.viewport {
+  overflow: auto;
+  overflow-anchor: none;
+  overscroll-behavior: contain;
+  background: #eaf0f4;
+  padding: var(--pad);
+}
+
+.sheet {
+  width: clamp(740px, 100%, 1150px);
+  margin: auto;
+  position: relative;
+  isolation: isolate;
+  background: white;
+  box-shadow: 0 2px 5px #151f2814;
+}
+
+.sheet img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.word {
+  position: absolute;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--box-ink) 52%, transparent);
+  scroll-margin: 2.5em;
+}
+
+.word:hover {
+  background: color-mix(in srgb, var(--box-ink) 10%, transparent);
+}
+
+.word[aria-pressed="true"] {
+  outline: 2px solid var(--box-ink);
+  outline-offset: 0;
+  background: color-mix(in srgb, var(--box-ink) 16%, transparent);
+}
+
+.results {
+  border-top: 1px solid var(--rule);
+  padding: 1em var(--pad);
+  overflow-wrap: anywhere;
+  overflow: auto;
+  max-height: 42dvh;
+}
+
+.results dl {
+  display: grid;
+  gap: 0.7em 1.5em;
+  grid-template-columns: 1fr 1fr 0.8fr 0.6fr;
+}
+
+.results dt,
+.results p {
+  color: var(--dim);
+  font-size: 0.94em;
+}
+
+.results dd {
+  margin-top: 0.2em;
+  font: 440 1.35em/1.25 var(--display);
+  letter-spacing: -0.02em;
+}
+
+.results .number {
+  font: 410 1.12em/1.5 var(--number);
+}
+
+.results p {
+  margin-top: 0.7em;
+}
+
+@media (max-width: 620px) {
+  .toolbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding-block: 0;
+  }
+  .steps {
+    width: 100%;
+    gap: 0.5em;
+  }
+  .results dl {
+    grid-template-columns: 1fr 1fr;
+  }
+}

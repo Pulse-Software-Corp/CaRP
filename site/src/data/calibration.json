@@ -1,0 +1,1484 @@
+{
+  "revision": "621b9f72b65f929b9b00b699a757b435763d10f2",
+  "providers": {
+    "claude": {
+      "all": {
+        "bins": [
+          {
+            "index": 0,
+            "meanConfidence": 0.0,
+            "agreement": 100.0,
+            "count": 1,
+            "documents": 1,
+            "lo": null,
+            "hi": null
+          },
+          {
+            "index": 2,
+            "meanConfidence": 20.000000000000004,
+            "agreement": 0.0,
+            "count": 3,
+            "documents": 1,
+            "lo": null,
+            "hi": null
+          },
+          {
+            "index": 3,
+            "meanConfidence": 30.312499999999996,
+            "agreement": 68.75,
+            "count": 16,
+            "documents": 7,
+            "lo": 25.0,
+            "hi": 94.44444444444444
+          },
+          {
+            "index": 4,
+            "meanConfidence": 40.05681818181818,
+            "agreement": 64.77272727272727,
+            "count": 88,
+            "documents": 15,
+            "lo": 16.666666666666664,
+            "hi": 86.4517809139785
+          },
+          {
+            "index": 5,
+            "meanConfidence": 50.38961038961038,
+            "agreement": 48.05194805194805,
+            "count": 154,
+            "documents": 34,
+            "lo": 31.660123966942148,
+            "hi": 68.60640235360044
+          },
+          {
+            "index": 6,
+            "meanConfidence": 60.42213883677297,
+            "agreement": 73.17073170731707,
+            "count": 533,
+            "documents": 71,
+            "lo": 64.08824577422445,
+            "hi": 82.63487694537575
+          },
+          {
+            "index": 7,
+            "meanConfidence": 72.64264264264264,
+            "agreement": 73.49849849849849,
+            "count": 1332,
+            "documents": 96,
+            "lo": 66.27569085126242,
+            "hi": 79.94553150112964
+          },
+          {
+            "index": 8,
+            "meanConfidence": 83.98324756377968,
+            "agreement": 87.70393080039418,
+            "count": 9133,
+            "documents": 195,
+            "lo": 84.53804065219653,
+            "hi": 90.59977635595021
+          },
+          {
+            "index": 9,
+            "meanConfidence": 96.13800707868228,
+            "agreement": 99.46274616571377,
+            "count": 220380,
+            "documents": 293,
+            "lo": 99.3260597024262,
+            "hi": 99.58538966611346
+          }
+        ],
+        "count": 231640,
+        "ece": 3.358366430668277
+      },
+      "challenge": {
+        "bins": [
+          {
+            "index": 0,
+            "meanConfidence": 0.0,
+            "agreement": 100.0,
+            "count": 1,
+            "documents": 1,
+            "lo": null,
+            "hi": null
+          },
+          {
+            "index": 2,
+            "meanConfidence": 20.000000000000004,
+            "agreement": 0.0,
+            "count": 3,
+            "documents": 1,
+            "lo": null,
+            "hi": null
+          },
+          {
+            "index": 3,
+            "meanConfidence": 30.33333333333333,
+            "agreement": 66.66666666666666,
+            "count": 15,
+            "documents": 6,
+            "lo": 16.666666666666664,
+            "hi": 94.74021592442644
+          },
+          {
+            "index": 4,
+            "meanConfidence": 40.060240963855414,
+            "agreement": 65.06024096385542,
+            "count": 83,
+            "documents": 12,
+            "lo": 11.527777777777779,
+            "hi": 84.96600543912975
+          },
+          {
+            "index": 5,
+            "meanConfidence": 50.41984732824427,
+            "agreement": 44.274809160305345,
+            "count": 131,
+            "documents": 29,
+            "lo": 28.355450756744904,
+            "hi": 65.75515866134904
+          },
+          {
+            "index": 6,
+            "meanConfidence": 60.543478260869556,
+            "agreement": 74.39613526570048,
+            "count": 414,
+            "documents": 59,
+            "lo": 61.875115873781006,
+            "hi": 84.83667787864934
+          },
+          {
+            "index": 7,
+            "meanConfidence": 72.78418451400329,
+            "agreement": 74.87644151565074,
+            "count": 1214,
+            "documents": 83,
+            "lo": 67.53527731892376,
+            "hi": 80.84979302943582
+          },
+          {
+            "index": 8,
+            "meanConfidence": 83.86008382642997,
+            "agreement": 87.58629191321499,
+            "count": 8112,
+            "documents": 163,
+            "lo": 84.22903648199035,
+            "hi": 90.46719765738855
+          },
+          {
+            "index": 9,
+            "meanConfidence": 96.19513486059505,
+            "agreement": 99.49584324627764,
+            "count": 187045,
+            "documents": 244,
+            "lo": 99.35704480253774,
+            "hi": 99.61215881660995
+          }
+        ],
+        "count": 197018,
+        "ece": 3.347247459622986
+      },
+      "control": {
+        "bins": [
+          {
+            "index": 3,
+            "meanConfidence": 30.0,
+            "agreement": 100.0,
+            "count": 1,
+            "documents": 1,
+            "lo": null,
+            "hi": null
+          },
+          {
+            "index": 4,
+            "meanConfidence": 40.0,
+            "agreement": 60.0,
+            "count": 5,
+            "documents": 3,
+            "lo": 0.0,
+            "hi": 100.0
+          },
+          {
+            "index": 5,
+            "meanConfidence": 50.21739130434783,
+            "agreement": 69.56521739130434,
+            "count": 23,
+            "documents": 5,
+            "lo": 20.0,
+            "hi": 100.0
+          },
+          {
+            "index": 6,
+            "meanConfidence": 59.99999999999995,
+            "agreement": 68.90756302521008,
+            "count": 119,
+            "documents": 12,
+            "lo": 41.66346153846154,
+            "hi": 83.33333333333334
+          },
+          {
+            "index": 7,
+            "meanConfidence": 71.18644067796612,
+            "agreement": 59.32203389830508,
+            "count": 118,
+            "documents": 13,
+            "lo": 30.326251078515963,
+            "hi": 78.77282982380747
+          },
+          {
+            "index": 8,
+            "meanConfidence": 84.96180215475025,
+            "agreement": 88.63858961802154,
+            "count": 1021,
+            "documents": 32,
+            "lo": 74.14088085827217,
+            "hi": 95.00367347743811
+          },
+          {
+            "index": 9,
+            "meanConfidence": 95.81745912704365,
+            "agreement": 99.2770361481926,
+            "count": 33335,
+            "documents": 49,
+            "lo": 98.77825042553583,
+            "hi": 99.65297010558852
+          }
+        ],
+        "count": 34622,
+        "ece": 3.528219051470166
+      }
+    },
+    "deepseek": {
+      "all": {
+        "bins": [
+          {
+            "index": 2,
+            "meanConfidence": 28.000000000000004,
+            "agreement": 0.0,
+            "count": 2,
+            "documents": 2,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          {
+            "index": 3,
+            "meanConfidence": 31.978494623655912,
+            "agreement": 1.0752688172043012,
+            "count": 93,
+            "documents": 8,
+            "lo": 0.0,
+            "hi": 15.384615384615385
+          },
+          {
+            "index": 4,
+            "meanConfidence": 44.59999999999999,
+            "agreement": 10.0,
+            "count": 30,
+            "documents": 11,
+            "lo": 0.0,
+            "hi": 27.27272727272727
+          },
+          {
+            "index": 5,
+            "meanConfidence": 54.234482758620686,
+            "agreement": 8.96551724137931,
+            "count": 145,
+            "documents": 28,
+            "lo": 4.429914370811615,
+            "hi": 15.504628584330547
+          },
+          {
+            "index": 6,
+            "meanConfidence": 66.8028846153846,
+            "agreement": 66.98717948717949,
+            "count": 624,
+            "documents": 29,
+            "lo": 12.044119099348213,
+            "hi": 90.28987137714181
+          },
+          {
+            "index": 7,
+            "meanConfidence": 73.90108695652174,
+            "agreement": 26.956521739130434,
+            "count": 920,
+            "documents": 60,
+            "lo": 16.60527106259972,
+            "hi": 34.74330922518234
+          },
+          {
+            "index": 8,
+            "meanConfidence": 83.74658385093167,
+            "agreement": 53.41614906832298,
+            "count": 1610,
+            "documents": 101,
+            "lo": 47.866007261969244,
+            "hi": 60.13820558366527
+          },
+          {
+            "index": 9,
+            "meanConfidence": 98.60987852425538,
+            "agreement": 94.30284062276212,
+            "count": 226218,
+            "documents": 298,
+            "lo": 93.61984953619586,
+            "hi": 94.93483856781428
+          }
+        ],
+        "count": 229642,
+        "ece": 4.689897753895203
+      },
+      "challenge": {
+        "bins": [
+          {
+            "index": 2,
+            "meanConfidence": 28.000000000000004,
+            "agreement": 0.0,
+            "count": 2,
+            "documents": 2,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          {
+            "index": 3,
+            "meanConfidence": 31.898876404494374,
+            "agreement": 0.0,
+            "count": 89,
+            "documents": 7,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          {
+            "index": 4,
+            "meanConfidence": 44.74999999999999,
+            "agreement": 10.714285714285714,
+            "count": 28,
+            "documents": 10,
+            "lo": 0.0,
+            "hi": 30.0
+          },
+          {
+            "index": 5,
+            "meanConfidence": 54.10924369747898,
+            "agreement": 7.563025210084033,
+            "count": 119,
+            "documents": 25,
+            "lo": 3.821534497009773,
+            "hi": 14.285714285714285
+          },
+          {
+            "index": 6,
+            "meanConfidence": 66.86106346483704,
+            "agreement": 71.52658662092625,
+            "count": 583,
+            "documents": 26,
+            "lo": 14.671944259555605,
+            "hi": 92.53388791960569
+          },
+          {
+            "index": 7,
+            "meanConfidence": 73.70529327610873,
+            "agreement": 29.756795422031473,
+            "count": 699,
+            "documents": 52,
+            "lo": 16.345663265306122,
+            "hi": 36.98808720512114
+          },
+          {
+            "index": 8,
+            "meanConfidence": 84.12593828190157,
+            "agreement": 57.46455379482902,
+            "count": 1199,
+            "documents": 84,
+            "lo": 52.016836557202836,
+            "hi": 64.10046243734942
+          },
+          {
+            "index": 9,
+            "meanConfidence": 98.6070973006192,
+            "agreement": 94.32907966969123,
+            "count": 193637,
+            "documents": 248,
+            "lo": 93.68244897627167,
+            "hi": 94.95183587965715
+          }
+        ],
+        "count": 196356,
+        "ece": 4.5996888304915595
+      },
+      "control": {
+        "bins": [
+          {
+            "index": 3,
+            "meanConfidence": 33.75,
+            "agreement": 25.0,
+            "count": 4,
+            "documents": 1,
+            "lo": null,
+            "hi": null
+          },
+          {
+            "index": 4,
+            "meanConfidence": 42.50000000000001,
+            "agreement": 0.0,
+            "count": 2,
+            "documents": 1,
+            "lo": null,
+            "hi": null
+          },
+          {
+            "index": 5,
+            "meanConfidence": 54.80769230769232,
+            "agreement": 15.384615384615385,
+            "count": 26,
+            "documents": 3,
+            "lo": 0.0,
+            "hi": 100.0
+          },
+          {
+            "index": 6,
+            "meanConfidence": 65.97560975609757,
+            "agreement": 2.4390243902439024,
+            "count": 41,
+            "documents": 3,
+            "lo": 0.0,
+            "hi": 2.564102564102564
+          },
+          {
+            "index": 7,
+            "meanConfidence": 74.52036199095022,
+            "agreement": 18.099547511312217,
+            "count": 221,
+            "documents": 8,
+            "lo": 3.3496781637114403,
+            "hi": 55.181992337164736
+          },
+          {
+            "index": 8,
+            "meanConfidence": 82.63990267639902,
+            "agreement": 41.605839416058394,
+            "count": 411,
+            "documents": 17,
+            "lo": 21.28888888888889,
+            "hi": 54.056869369369366
+          },
+          {
+            "index": 9,
+            "meanConfidence": 98.62640802921949,
+            "agreement": 94.14689542985175,
+            "count": 32581,
+            "documents": 50,
+            "lo": 92.09770471440156,
+            "hi": 95.97634256430914
+          }
+        ],
+        "count": 33286,
+        "ece": 5.378567565943648
+      }
+    },
+    "gpt": {
+      "all": {
+        "bins": [
+          {
+            "index": 0,
+            "meanConfidence": 0.1,
+            "agreement": 100.0,
+            "count": 1,
+            "documents": 1,
+            "lo": null,
+            "hi": null
+          },
+          {
+            "index": 1,
+            "meanConfidence": 12.0,
+            "agreement": 0.0,
+            "count": 2,
+            "documents": 2,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          {
+            "index": 2,
+            "meanConfidence": 24.666666666666668,
+            "agreement": 33.33333333333333,
+            "count": 3,
+            "documents": 3,
+            "lo": 0.0,
+            "hi": 100.0
+          },
+          {
+            "index": 3,
+            "meanConfidence": 32.8,
+            "agreement": 40.0,
+            "count": 5,
+            "documents": 3,
+            "lo": 0.0,
+            "hi": 100.0
+          },
+          {
+            "index": 4,
+            "meanConfidence": 45.27272727272727,
+            "agreement": 27.27272727272727,
+            "count": 11,
+            "documents": 8,
+            "lo": 0.0,
+            "hi": 50.0
+          },
+          {
+            "index": 5,
+            "meanConfidence": 54.19047619047619,
+            "agreement": 52.38095238095239,
+            "count": 21,
+            "documents": 12,
+            "lo": 16.65,
+            "hi": 78.26086956521739
+          },
+          {
+            "index": 6,
+            "meanConfidence": 65.08823529411765,
+            "agreement": 52.94117647058824,
+            "count": 34,
+            "documents": 21,
+            "lo": 24.13448275862069,
+            "hi": 74.19917479369842
+          },
+          {
+            "index": 7,
+            "meanConfidence": 73.85135135135134,
+            "agreement": 62.16216216216216,
+            "count": 74,
+            "documents": 28,
+            "lo": 29.538525498891353,
+            "hi": 79.87337662337663
+          },
+          {
+            "index": 8,
+            "meanConfidence": 85.3690909090909,
+            "agreement": 66.18181818181819,
+            "count": 275,
+            "documents": 64,
+            "lo": 52.197204968944106,
+            "hi": 76.83211171489953
+          },
+          {
+            "index": 9,
+            "meanConfidence": 99.51729322033181,
+            "agreement": 98.94559221934395,
+            "count": 235867,
+            "documents": 298,
+            "lo": 98.60896847713987,
+            "hi": 99.22498407792932
+          }
+        ],
+        "count": 236293,
+        "ece": 0.6001946735620736
+      },
+      "challenge": {
+        "bins": [
+          {
+            "index": 1,
+            "meanConfidence": 12.0,
+            "agreement": 0.0,
+            "count": 1,
+            "documents": 1,
+            "lo": null,
+            "hi": null
+          },
+          {
+            "index": 2,
+            "meanConfidence": 24.666666666666668,
+            "agreement": 33.33333333333333,
+            "count": 3,
+            "documents": 3,
+            "lo": 0.0,
+            "hi": 100.0
+          },
+          {
+            "index": 3,
+            "meanConfidence": 32.8,
+            "agreement": 40.0,
+            "count": 5,
+            "documents": 3,
+            "lo": 0.0,
+            "hi": 100.0
+          },
+          {
+            "index": 4,
+            "meanConfidence": 45.0,
+            "agreement": 30.0,
+            "count": 10,
+            "documents": 7,
+            "lo": 0.0,
+            "hi": 50.0
+          },
+          {
+            "index": 5,
+            "meanConfidence": 54.333333333333336,
+            "agreement": 61.111111111111114,
+            "count": 18,
+            "documents": 11,
+            "lo": 28.515037593984964,
+            "hi": 85.72660098522165
+          },
+          {
+            "index": 6,
+            "meanConfidence": 64.76666666666667,
+            "agreement": 56.666666666666664,
+            "count": 30,
+            "documents": 18,
+            "lo": 24.97844827586207,
+            "hi": 79.0757818765036
+          },
+          {
+            "index": 7,
+            "meanConfidence": 74.95652173913044,
+            "agreement": 47.82608695652174,
+            "count": 46,
+            "documents": 25,
+            "lo": 25.804147465437786,
+            "hi": 65.75432588320115
+          },
+          {
+            "index": 8,
+            "meanConfidence": 85.49202127659574,
+            "agreement": 62.23404255319149,
+            "count": 188,
+            "documents": 54,
+            "lo": 51.07197200243457,
+            "hi": 71.21579876434245
+          },
+          {
+            "index": 9,
+            "meanConfidence": 99.52296300737456,
+            "agreement": 99.00323760417291,
+            "count": 200148,
+            "documents": 248,
+            "lo": 98.67355428885536,
+            "hi": 99.27899927612407
+          }
+        ],
+        "count": 200449,
+        "ece": 0.5499229230377968
+      },
+      "control": {
+        "bins": [
+          {
+            "index": 0,
+            "meanConfidence": 0.1,
+            "agreement": 100.0,
+            "count": 1,
+            "documents": 1,
+            "lo": null,
+            "hi": null
+          },
+          {
+            "index": 1,
+            "meanConfidence": 12.0,
+            "agreement": 0.0,
+            "count": 1,
+            "documents": 1,
+            "lo": null,
+            "hi": null
+          },
+          {
+            "index": 4,
+            "meanConfidence": 48.0,
+            "agreement": 0.0,
+            "count": 1,
+            "documents": 1,
+            "lo": null,
+            "hi": null
+          },
+          {
+            "index": 5,
+            "meanConfidence": 53.333333333333336,
+            "agreement": 0.0,
+            "count": 3,
+            "documents": 1,
+            "lo": null,
+            "hi": null
+          },
+          {
+            "index": 6,
+            "meanConfidence": 67.5,
+            "agreement": 25.0,
+            "count": 4,
+            "documents": 3,
+            "lo": 0.0,
+            "hi": 100.0
+          },
+          {
+            "index": 7,
+            "meanConfidence": 72.03571428571426,
+            "agreement": 85.71428571428571,
+            "count": 28,
+            "documents": 3,
+            "lo": 0.0,
+            "hi": 96.0
+          },
+          {
+            "index": 8,
+            "meanConfidence": 85.10344827586208,
+            "agreement": 74.71264367816092,
+            "count": 87,
+            "documents": 10,
+            "lo": 33.33333333333333,
+            "hi": 90.83522727272727
+          },
+          {
+            "index": 9,
+            "meanConfidence": 99.48552311094934,
+            "agreement": 98.62258181919987,
+            "count": 35719,
+            "documents": 50,
+            "lo": 97.46223829044483,
+            "hi": 99.48223737828549
+          }
+        ],
+        "count": 35844,
+        "ece": 0.9095050775582982
+      }
+    },
+    "kimi": {
+      "all": {
+        "bins": [
+          {
+            "index": 0,
+            "meanConfidence": 0.0,
+            "agreement": 33.33333333333333,
+            "count": 6,
+            "documents": 4,
+            "lo": 0.0,
+            "hi": 100.0
+          },
+          {
+            "index": 2,
+            "meanConfidence": 22.919999999999998,
+            "agreement": 40.0,
+            "count": 25,
+            "documents": 10,
+            "lo": 0.0,
+            "hi": 76.95312499999999
+          },
+          {
+            "index": 3,
+            "meanConfidence": 33.599999999999994,
+            "agreement": 20.0,
+            "count": 20,
+            "documents": 6,
+            "lo": 0.0,
+            "hi": 34.78260869565217
+          },
+          {
+            "index": 4,
+            "meanConfidence": 44.225,
+            "agreement": 22.5,
+            "count": 40,
+            "documents": 17,
+            "lo": 7.405149051490514,
+            "hi": 37.0486111111111
+          },
+          {
+            "index": 5,
+            "meanConfidence": 54.120000000000005,
+            "agreement": 56.00000000000001,
+            "count": 50,
+            "documents": 24,
+            "lo": 33.992105263157896,
+            "hi": 79.42647058823528
+          },
+          {
+            "index": 6,
+            "meanConfidence": 64.57758620689657,
+            "agreement": 55.172413793103445,
+            "count": 116,
+            "documents": 28,
+            "lo": 40.42499462712228,
+            "hi": 69.7689454691259
+          },
+          {
+            "index": 7,
+            "meanConfidence": 73.55623721881389,
+            "agreement": 76.68711656441718,
+            "count": 489,
+            "documents": 54,
+            "lo": 65.30514877706808,
+            "hi": 82.65215326991049
+          },
+          {
+            "index": 8,
+            "meanConfidence": 84.86462585034015,
+            "agreement": 76.36054421768708,
+            "count": 2940,
+            "documents": 88,
+            "lo": 66.9771069576614,
+            "hi": 82.64986645433844
+          },
+          {
+            "index": 9,
+            "meanConfidence": 98.82448896966207,
+            "agreement": 98.22848814193688,
+            "count": 222296,
+            "documents": 293,
+            "lo": 97.8620996854508,
+            "hi": 98.54260423555068
+          }
+        ],
+        "count": 225982,
+        "ece": 0.7167588569001037
+      },
+      "challenge": {
+        "bins": [
+          {
+            "index": 0,
+            "meanConfidence": 0.0,
+            "agreement": 40.0,
+            "count": 5,
+            "documents": 3,
+            "lo": 0.0,
+            "hi": 100.0
+          },
+          {
+            "index": 2,
+            "meanConfidence": 22.16666666666667,
+            "agreement": 55.55555555555556,
+            "count": 18,
+            "documents": 8,
+            "lo": 0.0,
+            "hi": 86.67105263157895
+          },
+          {
+            "index": 3,
+            "meanConfidence": 33.77777777777777,
+            "agreement": 22.22222222222222,
+            "count": 18,
+            "documents": 5,
+            "lo": 0.0,
+            "hi": 40.0
+          },
+          {
+            "index": 4,
+            "meanConfidence": 44.666666666666664,
+            "agreement": 20.0,
+            "count": 30,
+            "documents": 12,
+            "lo": 0.0,
+            "hi": 35.9
+          },
+          {
+            "index": 5,
+            "meanConfidence": 54.31707317073171,
+            "agreement": 53.65853658536586,
+            "count": 41,
+            "documents": 19,
+            "lo": 30.432841614906835,
+            "hi": 80.0
+          },
+          {
+            "index": 6,
+            "meanConfidence": 64.68686868686868,
+            "agreement": 52.52525252525253,
+            "count": 99,
+            "documents": 25,
+            "lo": 36.45113031914893,
+            "hi": 69.53209918478261
+          },
+          {
+            "index": 7,
+            "meanConfidence": 74.77408637873754,
+            "agreement": 72.75747508305648,
+            "count": 301,
+            "documents": 46,
+            "lo": 62.543415756181716,
+            "hi": 80.48066359041968
+          },
+          {
+            "index": 8,
+            "meanConfidence": 84.67136752136753,
+            "agreement": 80.12820512820514,
+            "count": 2340,
+            "documents": 75,
+            "lo": 70.98209908963585,
+            "hi": 84.73981566820277
+          },
+          {
+            "index": 9,
+            "meanConfidence": 98.82617451798006,
+            "agreement": 98.3336600666536,
+            "count": 188737,
+            "documents": 244,
+            "lo": 97.94808372266307,
+            "hi": 98.6679796476874
+          }
+        ],
+        "count": 191589,
+        "ece": 0.5593938065337999
+      },
+      "control": {
+        "bins": [
+          {
+            "index": 0,
+            "meanConfidence": 0.0,
+            "agreement": 0.0,
+            "count": 1,
+            "documents": 1,
+            "lo": null,
+            "hi": null
+          },
+          {
+            "index": 2,
+            "meanConfidence": 24.857142857142858,
+            "agreement": 0.0,
+            "count": 7,
+            "documents": 2,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          {
+            "index": 3,
+            "meanConfidence": 32.0,
+            "agreement": 0.0,
+            "count": 2,
+            "documents": 1,
+            "lo": null,
+            "hi": null
+          },
+          {
+            "index": 4,
+            "meanConfidence": 42.9,
+            "agreement": 30.0,
+            "count": 10,
+            "documents": 5,
+            "lo": 0.0,
+            "hi": 50.0
+          },
+          {
+            "index": 5,
+            "meanConfidence": 53.22222222222223,
+            "agreement": 66.66666666666666,
+            "count": 9,
+            "documents": 5,
+            "lo": 0.0,
+            "hi": 100.0
+          },
+          {
+            "index": 6,
+            "meanConfidence": 63.941176470588246,
+            "agreement": 70.58823529411765,
+            "count": 17,
+            "documents": 3,
+            "lo": 0.0,
+            "hi": 100.0
+          },
+          {
+            "index": 7,
+            "meanConfidence": 71.6063829787234,
+            "agreement": 82.97872340425532,
+            "count": 188,
+            "documents": 8,
+            "lo": 16.666666666666664,
+            "hi": 87.09677419354838
+          },
+          {
+            "index": 8,
+            "meanConfidence": 85.61833333333334,
+            "agreement": 61.66666666666667,
+            "count": 600,
+            "documents": 13,
+            "lo": 39.735516702829045,
+            "hi": 81.48290598290598
+          },
+          {
+            "index": 9,
+            "meanConfidence": 98.8150093864537,
+            "agreement": 97.63699752674394,
+            "count": 33559,
+            "documents": 49,
+            "lo": 96.43426593262592,
+            "hi": 98.58105648610677
+          }
+        ],
+        "count": 34393,
+        "ece": 1.646931061553214
+      }
+    },
+    "nemotron": {
+      "all": {
+        "bins": [
+          {
+            "index": 3,
+            "meanConfidence": 30.0,
+            "agreement": 0.0,
+            "count": 1,
+            "documents": 1,
+            "lo": null,
+            "hi": null
+          },
+          {
+            "index": 4,
+            "meanConfidence": 40.00000000000001,
+            "agreement": 0.0,
+            "count": 14,
+            "documents": 1,
+            "lo": null,
+            "hi": null
+          },
+          {
+            "index": 5,
+            "meanConfidence": 50.0,
+            "agreement": 0.0,
+            "count": 15,
+            "documents": 3,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          {
+            "index": 6,
+            "meanConfidence": 60.00000000000001,
+            "agreement": 7.6923076923076925,
+            "count": 52,
+            "documents": 8,
+            "lo": 0.0,
+            "hi": 17.02127659574468
+          },
+          {
+            "index": 7,
+            "meanConfidence": 72.36434108527132,
+            "agreement": 53.100775193798455,
+            "count": 258,
+            "documents": 25,
+            "lo": 13.633292383292382,
+            "hi": 71.15250333373743
+          },
+          {
+            "index": 8,
+            "meanConfidence": 80.77952952952954,
+            "agreement": 49.849849849849846,
+            "count": 3996,
+            "documents": 89,
+            "lo": 37.04315643275889,
+            "hi": 63.918937408572575
+          },
+          {
+            "index": 9,
+            "meanConfidence": 96.61812265483506,
+            "agreement": 92.94912346074855,
+            "count": 230794,
+            "documents": 298,
+            "lo": 91.82470811808975,
+            "hi": 93.92438086295594
+          }
+        ],
+        "count": 235130,
+        "ece": 4.165389359077965
+      },
+      "challenge": {
+        "bins": [
+          {
+            "index": 3,
+            "meanConfidence": 30.0,
+            "agreement": 0.0,
+            "count": 1,
+            "documents": 1,
+            "lo": null,
+            "hi": null
+          },
+          {
+            "index": 4,
+            "meanConfidence": 40.00000000000001,
+            "agreement": 0.0,
+            "count": 14,
+            "documents": 1,
+            "lo": null,
+            "hi": null
+          },
+          {
+            "index": 5,
+            "meanConfidence": 50.0,
+            "agreement": 0.0,
+            "count": 14,
+            "documents": 2,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          {
+            "index": 6,
+            "meanConfidence": 60.00000000000001,
+            "agreement": 9.75609756097561,
+            "count": 41,
+            "documents": 7,
+            "lo": 0.0,
+            "hi": 18.181818181818183
+          },
+          {
+            "index": 7,
+            "meanConfidence": 72.46963562753037,
+            "agreement": 54.25101214574899,
+            "count": 247,
+            "documents": 23,
+            "lo": 13.33132530120482,
+            "hi": 71.04153325404812
+          },
+          {
+            "index": 8,
+            "meanConfidence": 80.94848084544253,
+            "agreement": 57.59577278731837,
+            "count": 3028,
+            "documents": 76,
+            "lo": 44.736474273255354,
+            "hi": 69.41055636849741
+          },
+          {
+            "index": 9,
+            "meanConfidence": 96.61267206952654,
+            "agreement": 93.01011378647313,
+            "count": 196069,
+            "documents": 248,
+            "lo": 91.77067353786236,
+            "hi": 94.20351051337764
+          }
+        ],
+        "count": 199414,
+        "ece": 3.936092751762662
+      },
+      "control": {
+        "bins": [
+          {
+            "index": 5,
+            "meanConfidence": 50.0,
+            "agreement": 0.0,
+            "count": 1,
+            "documents": 1,
+            "lo": null,
+            "hi": null
+          },
+          {
+            "index": 6,
+            "meanConfidence": 59.999999999999986,
+            "agreement": 0.0,
+            "count": 11,
+            "documents": 1,
+            "lo": null,
+            "hi": null
+          },
+          {
+            "index": 7,
+            "meanConfidence": 70.0,
+            "agreement": 27.27272727272727,
+            "count": 11,
+            "documents": 2,
+            "lo": 0.0,
+            "hi": 30.0
+          },
+          {
+            "index": 8,
+            "meanConfidence": 80.25103305785125,
+            "agreement": 25.6198347107438,
+            "count": 968,
+            "documents": 13,
+            "lo": 17.514483394833952,
+            "hi": 51.06382978723404
+          },
+          {
+            "index": 9,
+            "meanConfidence": 96.64889848812096,
+            "agreement": 92.60475161987041,
+            "count": 34725,
+            "documents": 50,
+            "lo": 89.898829793743,
+            "hi": 94.9163952021969
+          }
+        ],
+        "count": 35716,
+        "ece": 5.4456266099227335
+      }
+    },
+    "ocr": {
+      "all": {
+        "bins": [
+          {
+            "index": 0,
+            "meanConfidence": 7.13316715542522,
+            "agreement": 28.592375366568916,
+            "count": 682,
+            "documents": 71,
+            "lo": 6.494925441988575,
+            "hi": 46.428186617008365
+          },
+          {
+            "index": 1,
+            "meanConfidence": 14.615530726256983,
+            "agreement": 35.28864059590317,
+            "count": 1074,
+            "documents": 128,
+            "lo": 18.21090883676257,
+            "hi": 52.365118413150384
+          },
+          {
+            "index": 2,
+            "meanConfidence": 25.027163323782236,
+            "agreement": 45.94078319006686,
+            "count": 1047,
+            "documents": 156,
+            "lo": 34.04059829059829,
+            "hi": 56.83527627786968
+          },
+          {
+            "index": 3,
+            "meanConfidence": 35.20413793103449,
+            "agreement": 59.33908045977011,
+            "count": 1392,
+            "documents": 179,
+            "lo": 48.964688235426806,
+            "hi": 68.75839346712851
+          },
+          {
+            "index": 4,
+            "meanConfidence": 45.353905419766214,
+            "agreement": 65.03719447396386,
+            "count": 1882,
+            "documents": 201,
+            "lo": 57.43203479364823,
+            "hi": 71.43897917068279
+          },
+          {
+            "index": 5,
+            "meanConfidence": 55.39492631578947,
+            "agreement": 79.66917293233082,
+            "count": 3325,
+            "documents": 237,
+            "lo": 73.60950394657614,
+            "hi": 83.97857884822511
+          },
+          {
+            "index": 6,
+            "meanConfidence": 65.35931016042781,
+            "agreement": 84.97326203208556,
+            "count": 5610,
+            "documents": 253,
+            "lo": 81.48227872404982,
+            "hi": 87.88110243357231
+          },
+          {
+            "index": 7,
+            "meanConfidence": 75.53621229698376,
+            "agreement": 90.16821345707656,
+            "count": 10344,
+            "documents": 283,
+            "lo": 87.91494234903513,
+            "hi": 92.43805659321424
+          },
+          {
+            "index": 8,
+            "meanConfidence": 85.86780803460624,
+            "agreement": 95.60330461298443,
+            "count": 28203,
+            "documents": 293,
+            "lo": 94.68755702733787,
+            "hi": 96.56670770342694
+          },
+          {
+            "index": 9,
+            "meanConfidence": 97.33178204986761,
+            "agreement": 99.30604589585172,
+            "count": 181280,
+            "documents": 291,
+            "lo": 99.13547245980106,
+            "hi": 99.44192569796797
+          }
+        ],
+        "count": 234839,
+        "ece": 4.700832357487468
+      },
+      "challenge": {
+        "bins": [
+          {
+            "index": 0,
+            "meanConfidence": 7.386861167002012,
+            "agreement": 37.02213279678068,
+            "count": 497,
+            "documents": 57,
+            "lo": 6.749961407841925,
+            "hi": 52.492878834247506
+          },
+          {
+            "index": 1,
+            "meanConfidence": 14.54281750266809,
+            "agreement": 38.52721451440768,
+            "count": 937,
+            "documents": 109,
+            "lo": 18.87089593208538,
+            "hi": 57.09922592259226
+          },
+          {
+            "index": 2,
+            "meanConfidence": 25.06991011235955,
+            "agreement": 49.43820224719101,
+            "count": 890,
+            "documents": 135,
+            "lo": 34.9158081846806,
+            "hi": 60.27079369264039
+          },
+          {
+            "index": 3,
+            "meanConfidence": 35.26181224489796,
+            "agreement": 61.142857142857146,
+            "count": 1225,
+            "documents": 150,
+            "lo": 48.85455631090066,
+            "hi": 70.67412312185337
+          },
+          {
+            "index": 4,
+            "meanConfidence": 45.37777844671884,
+            "agreement": 67.30885009030705,
+            "count": 1661,
+            "documents": 172,
+            "lo": 58.64791392008565,
+            "hi": 73.70453016717539
+          },
+          {
+            "index": 5,
+            "meanConfidence": 55.315040899795505,
+            "agreement": 80.70892978868439,
+            "count": 2934,
+            "documents": 201,
+            "lo": 73.6309882478987,
+            "hi": 85.24112240233161
+          },
+          {
+            "index": 6,
+            "meanConfidence": 65.35892977291842,
+            "agreement": 85.3238015138772,
+            "count": 4756,
+            "documents": 212,
+            "lo": 81.23320585051074,
+            "hi": 88.1606589251364
+          },
+          {
+            "index": 7,
+            "meanConfidence": 75.52269330332021,
+            "agreement": 90.34327518289251,
+            "count": 8885,
+            "documents": 239,
+            "lo": 87.54126893254413,
+            "hi": 92.6647877698708
+          },
+          {
+            "index": 8,
+            "meanConfidence": 85.84062250565728,
+            "agreement": 95.502982925324,
+            "count": 24305,
+            "documents": 245,
+            "lo": 94.41824257811977,
+            "hi": 96.46037020402727
+          },
+          {
+            "index": 9,
+            "meanConfidence": 97.34855384012795,
+            "agreement": 99.32761040571859,
+            "count": 153185,
+            "documents": 242,
+            "lo": 99.17964977966211,
+            "hi": 99.46135267090584
+          }
+        ],
+        "count": 199275,
+        "ece": 4.848408480742701
+      },
+      "control": {
+        "bins": [
+          {
+            "index": 0,
+            "meanConfidence": 6.451621621621621,
+            "agreement": 5.9459459459459465,
+            "count": 185,
+            "documents": 14,
+            "lo": 0.6535947712418301,
+            "hi": 20.225430237519554
+          },
+          {
+            "index": 1,
+            "meanConfidence": 15.112846715328468,
+            "agreement": 13.138686131386862,
+            "count": 137,
+            "documents": 19,
+            "lo": 7.78971028971029,
+            "hi": 19.18055784782967
+          },
+          {
+            "index": 2,
+            "meanConfidence": 24.784840764331218,
+            "agreement": 26.11464968152866,
+            "count": 157,
+            "documents": 21,
+            "lo": 12.49795751633987,
+            "hi": 38.585263520892
+          },
+          {
+            "index": 3,
+            "meanConfidence": 34.78107784431137,
+            "agreement": 46.10778443113773,
+            "count": 167,
+            "documents": 29,
+            "lo": 32.52227986166533,
+            "hi": 56.92361111111111
+          },
+          {
+            "index": 4,
+            "meanConfidence": 45.17447963800905,
+            "agreement": 47.963800904977376,
+            "count": 221,
+            "documents": 29,
+            "lo": 35.995522388059705,
+            "hi": 59.31063705435418
+          },
+          {
+            "index": 5,
+            "meanConfidence": 55.994373401534524,
+            "agreement": 71.86700767263427,
+            "count": 391,
+            "documents": 36,
+            "lo": 59.99390243902439,
+            "hi": 77.59155409037159
+          },
+          {
+            "index": 6,
+            "meanConfidence": 65.36142857142858,
+            "agreement": 83.02107728337236,
+            "count": 854,
+            "documents": 41,
+            "lo": 71.45625838838437,
+            "hi": 87.85582676719808
+          },
+          {
+            "index": 7,
+            "meanConfidence": 75.61854009595613,
+            "agreement": 89.10212474297464,
+            "count": 1459,
+            "documents": 44,
+            "lo": 82.49389641091769,
+            "hi": 93.54953978039242
+          },
+          {
+            "index": 8,
+            "meanConfidence": 86.03731657260133,
+            "agreement": 96.22883530015393,
+            "count": 3898,
+            "documents": 48,
+            "lo": 94.54555064687756,
+            "hi": 97.43282575876354
+          },
+          {
+            "index": 9,
+            "meanConfidence": 97.24033564691226,
+            "agreement": 99.1884676988788,
+            "count": 28095,
+            "documents": 49,
+            "lo": 98.55242227545642,
+            "hi": 99.62039391995829
+          }
+        ],
+        "count": 35564,
+        "ece": 3.8943929254302088
+      }
+    }
+  }
+}

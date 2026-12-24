@@ -1,0 +1,714 @@
+{
+  "revision": "621b9f72b65f929b9b00b699a757b435763d10f2",
+  "collectionSha256": "c71257459463014de776492a4c3e7679f7d75602a62a41406020b07cd6ca9b0f",
+  "corpus": {
+    "documents": 300,
+    "pages": 644,
+    "regions": 12650,
+    "challenge": 250,
+    "control": 50
+  },
+  "wordProviders": [
+    {
+      "id": "claude",
+      "name": "Claude Opus 5.5",
+      "words": {
+        "auroc": 0.9015942193435673,
+        "lo": 0.8741009317875804,
+        "hi": 0.922339729982565,
+        "ece": 3.3583664306682732,
+        "coverage": 97.2231549257941,
+        "count": 231640,
+        "returned": 238256,
+        "withConfidence": 238256,
+        "thresholds": {
+          "0.90": {
+            "retained": 95.13900880676913,
+            "error": 0.5372538342862329,
+            "errorShare": 40.5201916495551
+          },
+          "0.95": {
+            "retained": 83.2351925401485,
+            "error": 0.24999222015912367,
+            "errorShare": 16.49555099247091
+          },
+          "0.99": {
+            "retained": 11.115524089103781,
+            "error": 0.08544352959453162,
+            "errorShare": 0.7529089664613279
+          }
+        },
+        "agreement": 98.73855983422553,
+        "bins": [
+          {
+            "meanConfidence": 0.0,
+            "agreement": 100.0,
+            "count": 1
+          },
+          {
+            "meanConfidence": 20.000000000000004,
+            "agreement": 0.0,
+            "count": 3
+          },
+          {
+            "meanConfidence": 30.312499999999996,
+            "agreement": 68.75,
+            "count": 16
+          },
+          {
+            "meanConfidence": 40.05681818181818,
+            "agreement": 64.77272727272727,
+            "count": 88
+          },
+          {
+            "meanConfidence": 50.38961038961038,
+            "agreement": 48.05194805194805,
+            "count": 154
+          },
+          {
+            "meanConfidence": 60.42213883677297,
+            "agreement": 73.17073170731707,
+            "count": 533
+          },
+          {
+            "meanConfidence": 72.64264264264264,
+            "agreement": 73.49849849849849,
+            "count": 1332
+          },
+          {
+            "meanConfidence": 83.98324756377968,
+            "agreement": 87.70393080039418,
+            "count": 9133
+          },
+          {
+            "meanConfidence": 96.13800707868228,
+            "agreement": 99.46274616571377,
+            "count": 220380
+          }
+        ]
+      }
+    },
+    {
+      "id": "ocr",
+      "name": "Pulse Ultra OCR",
+      "words": {
+        "auroc": 0.9003066806903062,
+        "lo": 0.8839466625199487,
+        "hi": 0.9137199849903419,
+        "ece": 4.700832357487472,
+        "coverage": 96.08246663448084,
+        "count": 234839,
+        "returned": 244414,
+        "withConfidence": 244414,
+        "thresholds": {
+          "0.90": {
+            "retained": 77.19331116211532,
+            "error": 0.6939541041482788,
+            "errorShare": 15.713215088683489
+          },
+          "0.95": {
+            "retained": 61.98714864226129,
+            "error": 0.42522497767397127,
+            "errorShare": 7.731701224081938
+          },
+          "0.99": {
+            "retained": 28.279800203543704,
+            "error": 0.13852918147322774,
+            "errorShare": 1.1491381463902073
+          }
+        },
+        "agreement": 96.59085586295292,
+        "bins": [
+          {
+            "meanConfidence": 7.13316715542522,
+            "agreement": 28.592375366568916,
+            "count": 682
+          },
+          {
+            "meanConfidence": 14.615530726256983,
+            "agreement": 35.28864059590317,
+            "count": 1074
+          },
+          {
+            "meanConfidence": 25.027163323782236,
+            "agreement": 45.94078319006686,
+            "count": 1047
+          },
+          {
+            "meanConfidence": 35.20413793103449,
+            "agreement": 59.33908045977011,
+            "count": 1392
+          },
+          {
+            "meanConfidence": 45.353905419766214,
+            "agreement": 65.03719447396386,
+            "count": 1882
+          },
+          {
+            "meanConfidence": 55.39492631578947,
+            "agreement": 79.66917293233082,
+            "count": 3325
+          },
+          {
+            "meanConfidence": 65.35931016042781,
+            "agreement": 84.97326203208556,
+            "count": 5610
+          },
+          {
+            "meanConfidence": 75.53621229698376,
+            "agreement": 90.16821345707656,
+            "count": 10344
+          },
+          {
+            "meanConfidence": 85.86780803460624,
+            "agreement": 95.60330461298443,
+            "count": 28203
+          },
+          {
+            "meanConfidence": 97.33178204986761,
+            "agreement": 99.30604589585172,
+            "count": 181280
+          }
+        ]
+      }
+    },
+    {
+      "id": "gpt",
+      "name": "GPT-6.2 Sol",
+      "words": {
+        "auroc": 0.7690700811556261,
+        "lo": 0.7172112111962363,
+        "hi": 0.8077274200652185,
+        "ece": 0.6001946735620588,
+        "coverage": 95.89813311688312,
+        "count": 236293,
+        "returned": 246400,
+        "withConfidence": 246400,
+        "thresholds": {
+          "0.90": {
+            "retained": 99.81971535339599,
+            "error": 1.0544077806560477,
+            "errorShare": 93.88448471121178
+          },
+          "0.95": {
+            "retained": 99.57171816346654,
+            "error": 0.9707541195421644,
+            "errorShare": 86.22121555303889
+          },
+          "0.99": {
+            "retained": 98.42737618126648,
+            "error": 0.7193316622021954,
+            "errorShare": 63.15590788976972
+          }
+        },
+        "agreement": 98.87893420456805,
+        "bins": [
+          {
+            "meanConfidence": 0.1,
+            "agreement": 100.0,
+            "count": 1
+          },
+          {
+            "meanConfidence": 12.0,
+            "agreement": 0.0,
+            "count": 2
+          },
+          {
+            "meanConfidence": 24.666666666666668,
+            "agreement": 33.33333333333333,
+            "count": 3
+          },
+          {
+            "meanConfidence": 32.8,
+            "agreement": 40.0,
+            "count": 5
+          },
+          {
+            "meanConfidence": 45.27272727272727,
+            "agreement": 27.27272727272727,
+            "count": 11
+          },
+          {
+            "meanConfidence": 54.19047619047619,
+            "agreement": 52.38095238095239,
+            "count": 21
+          },
+          {
+            "meanConfidence": 65.08823529411765,
+            "agreement": 52.94117647058824,
+            "count": 34
+          },
+          {
+            "meanConfidence": 73.85135135135134,
+            "agreement": 62.16216216216216,
+            "count": 74
+          },
+          {
+            "meanConfidence": 85.3690909090909,
+            "agreement": 66.18181818181819,
+            "count": 275
+          },
+          {
+            "meanConfidence": 99.51729322033181,
+            "agreement": 98.94559221934395,
+            "count": 235867
+          }
+        ]
+      }
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek V4.1 Flash",
+      "words": {
+        "auroc": 0.659931249026116,
+        "lo": 0.6246931164884537,
+        "hi": 0.695350055493192,
+        "ece": 4.689897753895193,
+        "coverage": 96.9669587247968,
+        "count": 229642,
+        "returned": 236825,
+        "withConfidence": 236825,
+        "thresholds": {
+          "0.90": {
+            "retained": 98.50898354830562,
+            "error": 5.6971593772378855,
+            "errorShare": 87.26386349786715
+          },
+          "0.95": {
+            "retained": 97.15339528483466,
+            "error": 5.320813070079111,
+            "errorShare": 80.37781840341255
+          },
+          "0.99": {
+            "retained": 78.51438325741806,
+            "error": 4.287806014353696,
+            "errorShare": 52.34613040828763
+          }
+        },
+        "agreement": 93.56868517083112,
+        "bins": [
+          {
+            "meanConfidence": 28.000000000000004,
+            "agreement": 0.0,
+            "count": 2
+          },
+          {
+            "meanConfidence": 31.978494623655912,
+            "agreement": 1.0752688172043012,
+            "count": 93
+          },
+          {
+            "meanConfidence": 44.59999999999999,
+            "agreement": 10.0,
+            "count": 30
+          },
+          {
+            "meanConfidence": 54.234482758620686,
+            "agreement": 8.96551724137931,
+            "count": 145
+          },
+          {
+            "meanConfidence": 66.8028846153846,
+            "agreement": 66.98717948717949,
+            "count": 624
+          },
+          {
+            "meanConfidence": 73.90108695652174,
+            "agreement": 26.956521739130434,
+            "count": 920
+          },
+          {
+            "meanConfidence": 83.74658385093167,
+            "agreement": 53.41614906832298,
+            "count": 1610
+          },
+          {
+            "meanConfidence": 98.60987852425538,
+            "agreement": 94.30284062276212,
+            "count": 226218
+          }
+        ]
+      }
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi K3.1 Pro",
+      "words": {
+        "auroc": 0.7142096822041407,
+        "lo": 0.670009240021015,
+        "hi": 0.7598752726261104,
+        "ece": 0.7167588569001111,
+        "coverage": 96.59414404787347,
+        "count": 225982,
+        "returned": 233950,
+        "withConfidence": 233950,
+        "thresholds": {
+          "0.90": {
+            "retained": 98.36889663778531,
+            "error": 1.7715118580631228,
+            "errorShare": 80.58113361980766
+          },
+          "0.95": {
+            "retained": 96.69442698976025,
+            "error": 1.6058614629860146,
+            "errorShare": 71.80274196848782
+          },
+          "0.99": {
+            "retained": 90.10230903346284,
+            "error": 1.2469611767305944,
+            "errorShare": 51.95416410886025
+          }
+        },
+        "agreement": 97.83743838004797,
+        "bins": [
+          {
+            "meanConfidence": 0.0,
+            "agreement": 33.33333333333333,
+            "count": 6
+          },
+          {
+            "meanConfidence": 22.919999999999998,
+            "agreement": 40.0,
+            "count": 25
+          },
+          {
+            "meanConfidence": 33.599999999999994,
+            "agreement": 20.0,
+            "count": 20
+          },
+          {
+            "meanConfidence": 44.225,
+            "agreement": 22.5,
+            "count": 40
+          },
+          {
+            "meanConfidence": 54.120000000000005,
+            "agreement": 56.00000000000001,
+            "count": 50
+          },
+          {
+            "meanConfidence": 64.57758620689657,
+            "agreement": 55.172413793103445,
+            "count": 116
+          },
+          {
+            "meanConfidence": 73.55623721881389,
+            "agreement": 76.68711656441718,
+            "count": 489
+          },
+          {
+            "meanConfidence": 84.86462585034015,
+            "agreement": 76.36054421768708,
+            "count": 2940
+          },
+          {
+            "meanConfidence": 98.82448896966207,
+            "agreement": 98.22848814193688,
+            "count": 222296
+          }
+        ]
+      }
+    },
+    {
+      "id": "nemotron",
+      "name": "Nemotron 3.5 Super VL",
+      "words": {
+        "auroc": 0.6941501444274153,
+        "lo": 0.6521205052887666,
+        "hi": 0.7362026043827774,
+        "ece": 4.16538935907796,
+        "coverage": 98.67843998002341,
+        "count": 235130,
+        "returned": 238279,
+        "withConfidence": 238279,
+        "thresholds": {
+          "0.90": {
+            "retained": 98.15591374984052,
+            "error": 7.050876539251454,
+            "errorShare": 88.07642346828318
+          },
+          "0.95": {
+            "retained": 86.90936928507634,
+            "error": 5.389283092733057,
+            "errorShare": 59.60705780471963
+          },
+          "0.99": {
+            "retained": 32.63343682218347,
+            "error": 4.0857019978887275,
+            "errorShare": 16.96795843256116
+          }
+        },
+        "agreement": 92.14221919789053,
+        "bins": [
+          {
+            "meanConfidence": 30.0,
+            "agreement": 0.0,
+            "count": 1
+          },
+          {
+            "meanConfidence": 40.00000000000001,
+            "agreement": 0.0,
+            "count": 14
+          },
+          {
+            "meanConfidence": 50.0,
+            "agreement": 0.0,
+            "count": 15
+          },
+          {
+            "meanConfidence": 60.00000000000001,
+            "agreement": 7.6923076923076925,
+            "count": 52
+          },
+          {
+            "meanConfidence": 72.36434108527132,
+            "agreement": 53.100775193798455,
+            "count": 258
+          },
+          {
+            "meanConfidence": 80.77952952952954,
+            "agreement": 49.849849849849846,
+            "count": 3996
+          },
+          {
+            "meanConfidence": 96.61812265483506,
+            "agreement": 92.94912346074855,
+            "count": 230794
+          }
+        ]
+      }
+    }
+  ],
+  "blockProviders": [
+    {
+      "id": "pulse",
+      "name": "Pulse Ultra 3",
+      "block": {
+        "auroc": 0.8434188230197862,
+        "lo": 0.7824228965897401,
+        "hi": 0.9057604418316156,
+        "ece": 0.10750919297893854,
+        "coverage": 88.1234361968307,
+        "count": 10566,
+        "returned": 11990,
+        "withConfidence": 11643,
+        "thresholds": {
+          "0.90": {
+            "retained": 99.12928260458072,
+            "error": 2.3104831010120295,
+            "errorShare": 79.08496732026144
+          },
+          "0.95": {
+            "retained": 97.82320651145182,
+            "error": 2.04140866873065,
+            "errorShare": 68.95424836601308
+          },
+          "0.99": {
+            "retained": 79.81260647359456,
+            "error": 1.0435195066998697,
+            "errorShare": 28.75816993464052
+          }
+        },
+        "similarity": 99.24105358063747
+      }
+    },
+    {
+      "id": "gpt",
+      "name": "GPT-6.2 Sol",
+      "block": {
+        "auroc": 0.8032790032263222,
+        "lo": 0.7263393316107202,
+        "hi": 0.8629200469624052,
+        "ece": 0.2868054185993067,
+        "coverage": 87.03976435935199,
+        "count": 8865,
+        "returned": 10185,
+        "withConfidence": 10181,
+        "thresholds": {
+          "0.90": {
+            "retained": 99.9210377890581,
+            "error": 2.0094829532625877,
+            "errorShare": 97.26775956284153
+          },
+          "0.95": {
+            "retained": 99.86463620981387,
+            "error": 1.965435445611657,
+            "errorShare": 95.08196721311475
+          },
+          "0.99": {
+            "retained": 98.96221094190636,
+            "error": 1.6413997492305938,
+            "errorShare": 78.68852459016394
+          }
+        },
+        "similarity": 99.54885867866207
+      }
+    },
+    {
+      "id": "claude",
+      "name": "Claude Opus 5.5",
+      "block": {
+        "auroc": 0.7905245926703062,
+        "lo": 0.7247379875347708,
+        "hi": 0.8583780072689315,
+        "ece": 4.246581780265625,
+        "coverage": 88.48762292302476,
+        "count": 10438,
+        "returned": 11796,
+        "withConfidence": 11782,
+        "thresholds": {
+          "0.90": {
+            "retained": 94.7595324774861,
+            "error": 1.1930037407744414,
+            "errorShare": 63.78378378378379
+          },
+          "0.95": {
+            "retained": 79.1051925656256,
+            "error": 0.7024342981712487,
+            "errorShare": 31.351351351351354
+          },
+          "0.99": {
+            "retained": 4.598582103851313,
+            "error": 0.20833333333333334,
+            "errorShare": 0.5405405405405406
+          }
+        },
+        "similarity": 99.43416560858525
+      }
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek V4.1 Flash",
+      "block": {
+        "auroc": 0.7120811850446682,
+        "lo": 0.6606299874044158,
+        "hi": 0.7524831571026002,
+        "ece": 3.1539683581917064,
+        "coverage": 33.04058146577832,
+        "count": 3273,
+        "returned": 9906,
+        "withConfidence": 9906,
+        "thresholds": {
+          "0.90": {
+            "retained": 98.86953864955697,
+            "error": 9.363411619283065,
+            "errorShare": 90.17857142857143
+          },
+          "0.95": {
+            "retained": 96.82248701497097,
+            "error": 8.86715052066898,
+            "errorShare": 83.63095238095238
+          },
+          "0.99": {
+            "retained": 63.916895814237705,
+            "error": 5.11472275334608,
+            "errorShare": 31.845238095238095
+          }
+        },
+        "similarity": 95.01083600149687
+      }
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi K3.1 Pro",
+      "block": {
+        "auroc": 0.6711233890214797,
+        "lo": 0.5827565886411183,
+        "hi": 0.7733431300381971,
+        "ece": 0.38654790375029724,
+        "coverage": 83.43000773395205,
+        "count": 8630,
+        "returned": 10344,
+        "withConfidence": 10332,
+        "thresholds": {
+          "0.90": {
+            "retained": 98.87601390498261,
+            "error": 2.484472049689441,
+            "errorShare": 84.8
+          },
+          "0.95": {
+            "retained": 97.3928157589803,
+            "error": 2.2248661511005356,
+            "errorShare": 74.8
+          },
+          "0.99": {
+            "retained": 83.37195828505214,
+            "error": 1.8485059068797776,
+            "errorShare": 53.2
+          }
+        },
+        "similarity": 99.06268927107361
+      }
+    },
+    {
+      "id": "nemotron",
+      "name": "Nemotron 3.5 Super VL",
+      "block": {
+        "auroc": 0.4828268876611418,
+        "lo": 0.39134678584662946,
+        "hi": 0.5553751370314598,
+        "ece": 51.75035241174035,
+        "coverage": 8.777253315351764,
+        "count": 781,
+        "returned": 8898,
+        "withConfidence": 8898,
+        "thresholds": {
+          "0.90": {
+            "retained": 98.07938540332907,
+            "error": 76.37075718015666,
+            "errorShare": 97.5
+          },
+          "0.95": {
+            "retained": 92.18950064020487,
+            "error": 75.97222222222221,
+            "errorShare": 91.16666666666666
+          },
+          "0.99": {
+            "retained": 27.144686299615877,
+            "error": 90.56603773584906,
+            "errorShare": 32.0
+          }
+        },
+        "similarity": 45.16001890708168
+      }
+    }
+  ],
+  "parsers": [
+    {
+      "id": "pulse3",
+      "name": "Pulse Ultra 3",
+      "parseQuality": 85.45326931594211
+    },
+    {
+      "id": "gpt",
+      "name": "GPT-6.2 Sol",
+      "parseQuality": 84.15724914743605
+    },
+    {
+      "id": "claude",
+      "name": "Claude Opus 5.5",
+      "parseQuality": 83.50362282273095
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi K3.1 Pro",
+      "parseQuality": 76.53680607031272
+    },
+    {
+      "id": "nemotron",
+      "name": "Nemotron 3.5 Super VL",
+      "parseQuality": 56.97691726115167
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek V4.1 Flash",
+      "parseQuality": 56.84650355366067
+    }
+  ],
+  "comparison": {
+    "documents": 298,
+    "pages": 638,
+    "challenge": 248,
+    "control": 50
+  }
+}

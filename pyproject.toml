@@ -1,0 +1,51 @@
+[project]
+name = "carp"
+version = "0.1.0"
+description = "CaRP (Confidence and Reliability in Parsing) benchmark for word and block confidence in document parsing"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+dependencies = [
+  "beautifulsoup4>=4.15.0",
+  "edlib==1.3.9.post1",
+  "huggingface-hub>=1.0",
+  "numpy>=1.26.4",
+  "parse-bench",
+  "pydantic>=2.7.0",
+  "pypdfium2>=5.15.2",
+  "pillow>=10.0.0",
+  "requests>=2.32.0",
+  "rapidfuzz>=3.14.6",
+  "scipy>=1.17.1",
+]
+
+[project.urls]
+Repository = "https://github.com/Pulse-Software-Corp/CaRP"
+Dataset = "https://huggingface.co/datasets/pulse-ai/CaRP-300"
+Results = "https://huggingface.co/datasets/pulse-ai/CaRP-300-Results"
+
+[project.scripts]
+carp = "carp.cli:main"
+
+[dependency-groups]
+dev = ["pypdf>=6.4.0", "pytest>=8.0", "ruff>=0.14.5"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/carp"]
+
+[tool.uv.sources]
+parse-bench = { git = "https://github.com/run-llama/ParseBench.git", rev = "c61ff10646107900fdd400c6b3048e5f15f88cc2" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "site/tests"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

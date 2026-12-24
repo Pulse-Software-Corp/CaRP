@@ -1,0 +1,13 @@
+.resources {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 2.1vw, 32px);
+}
+
+.resources a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  white-space: nowrap;
+}

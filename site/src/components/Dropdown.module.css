@@ -1,0 +1,114 @@
+.trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  max-width: 100%;
+  border-radius: 0;
+  text-align: left;
+}
+
+.trigger:global(.select) {
+  justify-content: flex-start;
+  padding-right: 10px;
+  background-image: linear-gradient(var(--paper), var(--paper-2));
+  background-position: center;
+}
+
+.plain {
+  font: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  background: transparent;
+  border: 0;
+}
+
+.plain:is(:hover, [aria-expanded="true"]) {
+  background: var(--background);
+}
+
+.value {
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.caret {
+  margin-left: auto;
+  flex: none;
+  color: var(--muted-foreground);
+  transition: transform 120ms var(--ease-out);
+}
+
+.trigger[aria-expanded="true"] .caret {
+  transform: rotate(180deg);
+  color: var(--brand);
+}
+
+.list {
+  position: fixed;
+  z-index: 1000;
+  width: max-content;
+  padding: 4px;
+  margin: 0;
+  list-style: none;
+  background: var(--paper);
+  color: var(--foreground);
+  font: 400 14px/20px var(--sans);
+  box-shadow: var(--shadow-raised);
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-strong) transparent;
+}
+
+.list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 36px;
+  padding: 8px 10px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.list li[aria-selected="true"] {
+  font-weight: 520;
+}
+.list li[data-active="true"] {
+  background: var(--selected);
+}
+.list li[aria-selected="false"] .check {
+  visibility: hidden;
+}
+
+.name {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.detail {
+  margin-left: 10px;
+  color: var(--muted-foreground);
+  font: 400 12px/16px var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.check {
+  flex: none;
+  color: var(--brand);
+}
+
+@media (pointer: coarse) {
+  .list li {
+    min-height: 44px;
+  }
+}
+@media (forced-colors: active) {
+  .list li[data-active="true"] {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+}
