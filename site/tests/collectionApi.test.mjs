@@ -11,7 +11,7 @@ const production = {
 };
 
 function origin(file) {
-  return `/carp-300/${file}?cache=0`;
+  return `/carp-300/${results.collectionSha256}/${file}?cache=0`;
 }
 
 function mockStore(t) {
@@ -29,14 +29,14 @@ function mockStore(t) {
   return agent.get("https://test.private.blob.vercel-storage.com");
 }
 
-function approve(t, store, entries, firstReply) {
+function approve(t, store, entries, ...replies) {
   const hash = (value) => createHash("sha256").update(value).digest("hex");
   const manifest = Object.entries(entries).map(([file, data]) => hash(data) + "  " + file + "\n").join("");
   const previous = results.collectionSha256;
   results.collectionSha256 = hash(manifest);
   t.after(() => { results.collectionSha256 = previous; });
   const path = origin("SHA256SUMS");
-  if (firstReply) store.intercept({ path }).reply(...firstReply);
+  for (const reply of replies) store.intercept({ path }).reply(...reply);
   store.intercept({ path }).reply(200, manifest);
 }
 
@@ -132,8 +132,7 @@ test("the collection hides missing files and private store errors", async (t) =>
 
 test("a missing or replaced checksum file prevents reads until the approved file returns", async (t) => {
   const store = mockStore(t);
-  store.intercept({ path: origin("SHA256SUMS") }).reply(404);
-  approve(t, store, { "index.json": "reviewed" }, [200, "replaced"]);
+  approve(t, store, { "index.json": "reviewed" }, [404], [200, "replaced"]);
   store.intercept({ path: origin("index.json") }).reply(200, "reviewed");
   for (const status of [404, 404, 200]) {
     const response = await request("index.json");

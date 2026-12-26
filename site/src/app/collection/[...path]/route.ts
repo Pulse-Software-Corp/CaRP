@@ -6,8 +6,12 @@ function sha256(bytes: ArrayBuffer) {
   return createHash("sha256").update(new Uint8Array(bytes)).digest("hex");
 }
 
+function collectionPath(digest: string, file: string) {
+  return `carp-300/${digest}/${file}`;
+}
+
 async function readManifest(digest: string) {
-  const blob = await get("carp-300/SHA256SUMS", {
+  const blob = await get(collectionPath(digest, "SHA256SUMS"), {
     access: "private",
     useCache: false,
     abortSignal: AbortSignal.timeout(15000),
@@ -27,8 +31,7 @@ async function readManifest(digest: string) {
 
 let approved: { digest: string; files: Promise<Map<string, string> | null> } | undefined;
 
-async function checksums() {
-  const digest = results.collectionSha256;
+async function checksums(digest: string) {
   if (!approved || approved.digest !== digest) approved = { digest, files: readManifest(digest) };
   const pending = approved;
   try {
@@ -76,9 +79,10 @@ export async function GET(request: Request, { params }: { params: Promise<{ path
   if (!type) return unavailable();
   try {
     const file = path.join("/");
-    const expected = (await checksums())?.get(file);
+    const digest = results.collectionSha256;
+    const expected = (await checksums(digest))?.get(file);
     if (!expected) return unavailable();
-    const blob = await get("carp-300/" + file, {
+    const blob = await get(collectionPath(digest, file), {
       access: "private",
       useCache: false,
       abortSignal: request.signal,
