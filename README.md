@@ -5,7 +5,7 @@
 CaRP measures how well a document parser’s confidence predicts the quality of its output. The benchmark covers 300 PDFs and 644 pages, with 250 challenge documents and 50 randomly sampled controls.
 
 - [CaRP-300](https://huggingface.co/datasets/pulse-ai/CaRP-300/tree/297a5664851e7d33caf0485ac92e783fedf5a41f) contains PDFs and human-reviewed ground truth, including alternative readings.
-- [CaRP-300-Results](https://huggingface.co/datasets/pulse-ai/CaRP-300-Results/tree/621b9f72b65f929b9b00b699a757b435763d10f2) contains saved provider outputs. Each filename identifies the corresponding PDF.
+- [CaRP-300-Results](https://huggingface.co/datasets/pulse-ai/CaRP-300-Results/tree/88f06d20d328c864afde15dd17f58e4420163112) contains saved provider outputs. Each filename identifies the corresponding PDF.
 
 ## Reproduce the benchmark
 
@@ -16,12 +16,12 @@ uv sync --locked
 uv run hf download pulse-ai/CaRP-300 --repo-type dataset \
   --revision 297a5664851e7d33caf0485ac92e783fedf5a41f --local-dir data/CaRP-300
 uv run hf download pulse-ai/CaRP-300-Results --repo-type dataset \
-  --revision 621b9f72b65f929b9b00b699a757b435763d10f2 --local-dir data/CaRP-300-Results
-uv run --offline carp benchmark --metrics both \
+  --revision 88f06d20d328c864afde15dd17f58e4420163112 --local-dir data/CaRP-300-Results
+uv run --offline carp benchmark --study paired --metrics both \
   --benchmark data/CaRP-300 --results data/CaRP-300-Results --output scores
 ```
 
-Scoring runs locally without provider keys or inference calls. The default paired study uses the 298 PDFs shared by all seven systems for the revised paper and website. To reproduce the original four-system comparison on all 300 PDFs, add `--study main` and choose a new output directory. Use `--metrics documents` for the default document scores or `--metrics confidence` for the pooled word and block evaluation.
+Scoring runs locally without provider keys or inference calls. The default paired study uses the 298 PDFs shared by all seven systems for the revised paper and website. For a four-system comparison on all 300 PDFs, replace `--study paired` with `--study main` and choose a new output directory. This selects the comparison cohort and systems. To repeat a historical run, also use its original input and prediction revisions. Use `--metrics documents` for the default document scores or `--metrics confidence` for the pooled word and block evaluation.
 
 | Output | Contents |
 | --- | --- |

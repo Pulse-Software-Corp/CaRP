@@ -1,6 +1,6 @@
 {
-  "revision": "621b9f72b65f929b9b00b699a757b435763d10f2",
-  "collectionSha256": "c71257459463014de776492a4c3e7679f7d75602a62a41406020b07cd6ca9b0f",
+  "revision": "88f06d20d328c864afde15dd17f58e4420163112",
+  "collectionSha256": "a9c8937523a3a2f9fcff777f0c6de139bebec6705c9216c1c55e10e4540ec9f2",
   "corpus": {
     "documents": 300,
     "pages": 644,
@@ -92,82 +92,82 @@
       "id": "ocr",
       "name": "Pulse Ultra OCR",
       "words": {
-        "auroc": 0.9003066806903062,
-        "lo": 0.8839466625199487,
-        "hi": 0.9137199849903419,
-        "ece": 4.700832357487472,
-        "coverage": 96.08246663448084,
-        "count": 234839,
-        "returned": 244414,
-        "withConfidence": 244414,
+        "auroc": 0.9091491643844939,
+        "lo": 0.8916644531371808,
+        "hi": 0.922546838367972,
+        "ece": 1.8230327288244081,
+        "coverage": 96.15660786896278,
+        "count": 234350,
+        "returned": 243717,
+        "withConfidence": 243717,
         "thresholds": {
           "0.90": {
-            "retained": 77.19331116211532,
-            "error": 0.6939541041482788,
-            "errorShare": 15.713215088683489
+            "retained": 89.16193727330915,
+            "error": 0.8480457140669343,
+            "errorShare": 29.362054681027338
           },
           "0.95": {
-            "retained": 61.98714864226129,
-            "error": 0.42522497767397127,
-            "errorShare": 7.731701224081938
+            "retained": 75.55067207168764,
+            "error": 0.4687861826684665,
+            "errorShare": 13.753106876553439
           },
           "0.99": {
-            "retained": 28.279800203543704,
-            "error": 0.13852918147322774,
-            "errorShare": 1.1491381463902073
+            "retained": 41.659483678259015,
+            "error": 0.11574429728871544,
+            "errorShare": 1.8724109362054682
           }
         },
-        "agreement": 96.59085586295292,
+        "agreement": 97.42479197781097,
         "bins": [
           {
-            "meanConfidence": 7.13316715542522,
-            "agreement": 28.592375366568916,
-            "count": 682
+            "meanConfidence": 6.7315492957746486,
+            "agreement": 25.352112676056336,
+            "count": 142
           },
           {
-            "meanConfidence": 14.615530726256983,
-            "agreement": 35.28864059590317,
-            "count": 1074
+            "meanConfidence": 15.661511111111109,
+            "agreement": 22.22222222222222,
+            "count": 225
           },
           {
-            "meanConfidence": 25.027163323782236,
-            "agreement": 45.94078319006686,
-            "count": 1047
+            "meanConfidence": 24.949217758985203,
+            "agreement": 28.541226215644823,
+            "count": 473
           },
           {
-            "meanConfidence": 35.20413793103449,
-            "agreement": 59.33908045977011,
-            "count": 1392
+            "meanConfidence": 34.99272941176471,
+            "agreement": 34.588235294117645,
+            "count": 425
           },
           {
-            "meanConfidence": 45.353905419766214,
-            "agreement": 65.03719447396386,
-            "count": 1882
+            "meanConfidence": 45.076602941176475,
+            "agreement": 54.55882352941176,
+            "count": 680
           },
           {
-            "meanConfidence": 55.39492631578947,
-            "agreement": 79.66917293233082,
-            "count": 3325
+            "meanConfidence": 54.96599348534201,
+            "agreement": 53.20304017372421,
+            "count": 921
           },
           {
-            "meanConfidence": 65.35931016042781,
-            "agreement": 84.97326203208556,
-            "count": 5610
+            "meanConfidence": 65.39161471321695,
+            "agreement": 59.53865336658354,
+            "count": 1604
           },
           {
-            "meanConfidence": 75.53621229698376,
-            "agreement": 90.16821345707656,
-            "count": 10344
+            "meanConfidence": 75.42029812876628,
+            "agreement": 79.47986045036474,
+            "count": 3153
           },
           {
-            "meanConfidence": 85.86780803460624,
-            "agreement": 95.60330461298443,
-            "count": 28203
+            "meanConfidence": 86.58204714221422,
+            "agreement": 92.51800180018002,
+            "count": 17776
           },
           {
-            "meanConfidence": 97.33178204986761,
-            "agreement": 99.30604589585172,
-            "count": 181280
+            "meanConfidence": 97.78579935008689,
+            "agreement": 99.15195428593306,
+            "count": 208951
           }
         ]
       }
