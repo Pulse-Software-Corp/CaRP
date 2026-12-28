@@ -1,27 +1,22 @@
 import { useLayoutEffect, useMemo, useRef, useState, type PointerEvent } from "react";
 import { CurrencyDollar } from "@phosphor-icons/react";
 import { ProviderMark } from "@/components/ProviderMark";
-import { maxCostPerPage, type Model } from "./data";
-import { parserKey, ribbonColor } from "./figureSeries";
+import { minCostPerPage, maxCostPerPage, type Model } from "./data";
+import { costSignFills, parserKey, ribbonColor } from "./figureSeries";
 
 const dollar = <CurrencyDollar weight="bold" viewBox="50 10 156 236" width="0.6em" height="0.91em" />;
 
 function CostScale({ cost }: { cost: number }) {
-  const signs = 5;
-  const filled = signs * (cost / maxCostPerPage);
   return (
     <span className="ca-cost-scale" aria-hidden="true">
-      {Array.from({ length: signs }, (_, i) => {
-        const fraction = Math.max(0, Math.min(1, filled - i));
-        return (
-          <span key={i}>
-            {dollar}
-            {fraction > 0 && (
-              <span style={{ clipPath: `inset(0 ${100 * (1 - fraction)}% 0 0)` }}>{dollar}</span>
-            )}
-          </span>
-        );
-      })}
+      {costSignFills(cost, minCostPerPage, maxCostPerPage).map((fraction, i) => (
+        <span key={i}>
+          {dollar}
+          {fraction > 0 && (
+            <span style={{ clipPath: `inset(0 ${100 * (1 - fraction)}% 0 0)` }}>{dollar}</span>
+          )}
+        </span>
+      ))}
     </span>
   );
 }

@@ -17,6 +17,13 @@ export function ribbonColor(id: string) {
   return ribbonColors[parserKey(id)] ?? "var(--dim)";
 }
 
+export function costSignFills(cost: number, minCost: number, maxCost: number) {
+  const signs = 5;
+  const position = maxCost > minCost ? Math.max(0, (cost - minCost) / (maxCost - minCost)) : 0;
+  const filled = cost > 0 ? 1 + position * (signs - 1) : 0;
+  return Array.from({ length: signs }, (_, i) => Math.max(0, Math.min(1, filled - i)));
+}
+
 export function toggleParser(selected: string[], id: string, compare: boolean) {
   const key = parserKey(id);
   if (selected.includes(key)) return selected.filter((item) => item !== key);
