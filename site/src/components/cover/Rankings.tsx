@@ -2,7 +2,7 @@ import { useLayoutEffect, useMemo, useRef, useState } from "react";
 import { Info } from "@phosphor-icons/react";
 import { ProviderMark } from "@/components/ProviderMark";
 import { parsers } from "@/data/benchmark";
-import { attemptedPages, maxCostPerPage, models, type Unit, type Metric, type Model } from "./data";
+import { attemptedPages, maxCostPerPage, models, pulsePricePerPage, type Unit, type Metric, type Model } from "./data";
 import { Ribbons } from "./Ribbons";
 
 const metrics = [
@@ -39,11 +39,11 @@ function CostHeader() {
       <span>USD/page</span>
       {open && (
         <div className="ca-cost-note">
-          Five filled dollar signs represent ${maxCostPerPage.toFixed(4)} per page, the highest cost
-          in this benchmark. Select a provider for its exact cost. A dash means no price was reported.
+          Five dollar signs represent ${maxCostPerPage.toFixed(4)} per page. Select a provider to see its cost.
           <p>
-            We divide each run’s cost, including recorded retries and failures, by {attemptedPages} attempted
-            pages. We estimate GPT and Claude costs from token usage.
+            Pulse quotes {pulsePricePerPage * 100}¢ per page for both Ultra OCR and Ultra 3.
+            For the five language models, we divide each run’s cost, including retries and failures,
+            by {attemptedPages} attempted pages. GPT and Claude costs are estimates based on token usage.
           </p>
         </div>
       )}

@@ -13,12 +13,12 @@ test("ribbon pins and plot styles keep their parser across scoring units", () =>
   assert.deepEqual(keys(series.words), keys(series.similarity));
 });
 
-test("ribbon costs per attempted page match Table 3 for both scoring units", () => {
+test("ribbons use the Pulse per-page price and the language model costs from Table 3", () => {
   const prices = { gpt: "0.1109", claude: "0.3170", kimi: "0.1856", deepseek: "0.0122", nemotron: "0.0136" };
   for (const [unit, rows] of Object.entries(models)) {
     assert.equal(Math.max(...rows.map((row) => row.costPerPage ?? 0)), maxCostPerPage);
     const costs = rows.map(({ id, costPerPage }) => [id, costPerPage?.toFixed(4) ?? null]);
-    assert.deepEqual(Object.fromEntries(costs), { ...prices, [unit === "words" ? "ocr" : "pulse"]: null });
+    assert.deepEqual(Object.fromEntries(costs), { ...prices, [unit === "words" ? "ocr" : "pulse"]: "0.0150" });
   }
 });
 

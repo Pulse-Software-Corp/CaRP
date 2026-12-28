@@ -14,21 +14,23 @@ const shortNames: Record<string, string> = {
 };
 
 export const attemptedPages = 644;
-const runCostUSD: Record<string, number> = {
-  claude: 204.1309,
-  gpt: 71.4295,
-  deepseek: 7.872167,
-  kimi: 119.498922,
-  nemotron: 8.740157,
+export const pulsePricePerPage = 0.015;
+const costPerPageUSD: Record<string, number> = {
+  ocr: pulsePricePerPage,
+  pulse: pulsePricePerPage,
+  claude: 204.1309 / attemptedPages,
+  gpt: 71.4295 / attemptedPages,
+  deepseek: 7.872167 / attemptedPages,
+  kimi: 119.498922 / attemptedPages,
+  nemotron: 8.740157 / attemptedPages,
 };
 
-export const maxCostPerPage = Math.max(...Object.values(runCostUSD)) / attemptedPages;
+export const maxCostPerPage = Math.max(...Object.values(costPerPageUSD));
 
 type Provider = (typeof results.wordProviders)[number] | (typeof results.blockProviders)[number];
 
 function score(provider: Provider) {
   const { id, name } = provider;
-  const cost = runCostUSD[id];
   const stats = "words" in provider ? provider.words : provider.block;
   const { auroc, lo, hi, count, returned, coverage, ece } = stats;
   const { error: hce, errorShare: missed, retained } = stats.thresholds["0.95"];
@@ -37,7 +39,7 @@ function score(provider: Provider) {
     id,
     name,
     short: shortNames[id] ?? name,
-    costPerPage: cost == null ? null : cost / attemptedPages,
+    costPerPage: costPerPageUSD[id] ?? null,
     quality: "agreement" in stats ? stats.agreement : stats.similarity,
     count,
     returned,
