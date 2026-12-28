@@ -13,6 +13,20 @@ const shortNames: Record<string, string> = {
   pulse: "Ultra 3",
 };
 
+export const attemptedPages = 644;
+export const pulsePricePerPage = 0.015;
+const costPerPageUSD: Record<string, number> = {
+  ocr: pulsePricePerPage,
+  pulse: pulsePricePerPage,
+  claude: 204.1309 / attemptedPages,
+  gpt: 71.4295 / attemptedPages,
+  deepseek: 7.872167 / attemptedPages,
+  kimi: 119.498922 / attemptedPages,
+  nemotron: 8.740157 / attemptedPages,
+};
+
+export const maxCostPerPage = Math.max(...Object.values(costPerPageUSD));
+
 type Provider = (typeof results.wordProviders)[number] | (typeof results.blockProviders)[number];
 
 function score(provider: Provider) {
@@ -25,6 +39,7 @@ function score(provider: Provider) {
     id,
     name,
     short: shortNames[id] ?? name,
+    costPerPage: costPerPageUSD[id] ?? null,
     quality: "agreement" in stats ? stats.agreement : stats.similarity,
     count,
     returned,

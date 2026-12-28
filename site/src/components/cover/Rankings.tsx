@@ -1,7 +1,8 @@
 import { useLayoutEffect, useMemo, useRef, useState } from "react";
+import { Info } from "@phosphor-icons/react";
 import { ProviderMark } from "@/components/ProviderMark";
 import { parsers } from "@/data/benchmark";
-import { models, type Unit, type Metric, type Model } from "./data";
+import { attemptedPages, maxCostPerPage, models, pulsePricePerPage, type Unit, type Metric, type Model } from "./data";
 import { Ribbons } from "./Ribbons";
 
 const metrics = [
@@ -12,6 +13,43 @@ const metrics = [
 const metricName = { auroc: "AUROC", ece: "Expected calibration error", hce: "High-confidence error rate" };
 const pct = (n: number, precision = 2) => n.toFixed(precision) + "%";
 const fmt = (n: number) => n.toLocaleString("en-US");
+
+function CostHeader() {
+  const [open, setOpen] = useState(false);
+  return (
+    <div className="ca-cost-head">
+      <button
+        type="button"
+        aria-label="How we calculate cost per page in USD"
+        aria-expanded={open}
+        onClick={(event) => {
+          event.currentTarget.focus({ preventScroll: true });
+          setOpen(!open);
+        }}
+        onBlur={() => setOpen(false)}
+        onKeyDown={(event) => {
+          if (open && event.key === "Escape") {
+            event.stopPropagation();
+            setOpen(false);
+          }
+        }}
+      >
+        Cost <Info aria-hidden="true" />
+      </button>
+      <span>USD/page</span>
+      {open && (
+        <div className="ca-cost-note">
+          Five dollar signs represent ${maxCostPerPage.toFixed(4)} per page. Select a provider to see its cost.
+          <p>
+            Pulse quotes {pulsePricePerPage * 100}¢ per page for both Ultra OCR and Ultra 3.
+            For the five language models, we divide each run’s cost, including retries and failures,
+            by {attemptedPages} attempted pages. GPT and Claude costs are estimates based on token usage.
+          </p>
+        </div>
+      )}
+    </div>
+  );
+}
 
 function metricValue(model: Model, metric: Metric) {
   if (metric === "auroc") return model.auroc.toFixed(3);
@@ -231,6 +269,7 @@ export function Rankings({ view, unit, metric, onView, onUnit, onMetric }: Props
             </span>
           </div>
         )}
+        {!table && <CostHeader />}
       </div>
 
       {documents ? (

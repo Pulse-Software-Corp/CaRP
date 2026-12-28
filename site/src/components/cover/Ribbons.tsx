@@ -1,7 +1,30 @@
 import { useLayoutEffect, useMemo, useRef, useState, type PointerEvent } from "react";
+import { CurrencyDollar } from "@phosphor-icons/react";
 import { ProviderMark } from "@/components/ProviderMark";
-import type { Model } from "./data";
+import { maxCostPerPage, type Model } from "./data";
 import { parserKey, ribbonColor } from "./figureSeries";
+
+const dollar = <CurrencyDollar weight="bold" viewBox="50 10 156 236" width="0.6em" height="0.91em" />;
+
+function CostScale({ cost }: { cost: number }) {
+  const signs = 5;
+  const filled = signs * (cost / maxCostPerPage);
+  return (
+    <span className="ca-cost-scale" aria-hidden="true">
+      {Array.from({ length: signs }, (_, i) => {
+        const fraction = Math.max(0, Math.min(1, filled - i));
+        return (
+          <span key={i}>
+            {dollar}
+            {fraction > 0 && (
+              <span style={{ clipPath: `inset(0 ${100 * (1 - fraction)}% 0 0)` }}>{dollar}</span>
+            )}
+          </span>
+        );
+      })}
+    </span>
+  );
+}
 
 type Position = { left: number; right: number };
 
@@ -125,6 +148,9 @@ export function Ribbons({
         {indices.map((i) => {
           const model = models[i];
           const value = values[i][side];
+          const cost = model.costPerPage == null ? null : "$" + model.costPerPage.toFixed(4);
+          const costLabel = cost ? cost + " per page" : "cost per page unavailable";
+          const score = side === "left" ? quality + " " + value : metric + " " + value + ", " + costLabel;
           return (
             <button
               type="button"
@@ -135,7 +161,7 @@ export function Ribbons({
                 top: `${(ranks[i][side] / models.length) * 100}%`,
                 height: `${100 / models.length}%`,
               }}
-              aria-label={`${model.name}, ${side === "left" ? quality : metric} ${value}. Trace model`}
+              aria-label={`${model.name}, ${score}. Trace model`}
               aria-pressed={selected === i}
               onFocus={(event) => {
                 if (event.currentTarget.matches(":focus-visible")) onHover(i);
@@ -150,6 +176,11 @@ export function Ribbons({
                 <span className="ca-label">{compact ? model.short : model.name}</span>
               </span>
               <span className="ca-value">{value}</span>
+              {side === "right" && (
+                <span className="ca-cost">
+                  {active === i || model.costPerPage == null ? cost ?? "—" : <CostScale cost={model.costPerPage} />}
+                </span>
+              )}
             </button>
           );
         })}
