@@ -2,7 +2,16 @@ import { useLayoutEffect, useMemo, useRef, useState } from "react";
 import { Info } from "@phosphor-icons/react";
 import { ProviderMark } from "@/components/ProviderMark";
 import { parsers } from "@/data/benchmark";
-import { attemptedPages, maxCostPerPage, models, pulsePricePerPage, type Unit, type Metric, type Model } from "./data";
+import {
+  attemptedPages,
+  minCostPerPage,
+  maxCostPerPage,
+  models,
+  pulsePricePerPage,
+  type Unit,
+  type Metric,
+  type Model,
+} from "./data";
 import { Ribbons } from "./Ribbons";
 
 const metrics = [
@@ -39,8 +48,8 @@ function CostHeader() {
       <span>USD/page</span>
       {open && (
         <div className="ca-cost-note">
-          Every nonzero price shows at least one full dollar sign. Five represent ${maxCostPerPage.toFixed(4)}
-          {" "}per page. Select a provider to see its exact price.
+          One sign represents ${minCostPerPage.toFixed(4)} per page and five represent ${maxCostPerPage.toFixed(4)}.
+          Prices in between scale linearly. Select a provider to see its price.
           <p>
             Pulse quotes {pulsePricePerPage * 100}¢ per page for both Ultra OCR and Ultra 3.
             For the five language models, we divide each run’s cost, including retries and failures,

@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import results from "../src/data/results.json" with { type: "json" };
-import { loadCalibration, models, loadSeries, maxCostPerPage } from "../src/components/cover/data.ts";
+import { loadCalibration, models, loadSeries, minCostPerPage, maxCostPerPage } from "../src/components/cover/data.ts";
 import { at, calibrationBucket, costSignFills, parserKey, rankRows, ribbonColor, stepPaths, toggleParser } from "../src/components/cover/figureSeries.ts";
 
 const [calibration, series] = await Promise.all([loadCalibration(), loadSeries()]);
@@ -16,18 +16,21 @@ test("ribbon pins and plot styles keep their parser across scoring units", () =>
 test("ribbons use the Pulse per-page price and the language model costs from Table 3", () => {
   const prices = { gpt: "0.1109", claude: "0.3170", kimi: "0.1856", deepseek: "0.0122", nemotron: "0.0136" };
   for (const [unit, rows] of Object.entries(models)) {
-    assert.equal(Math.max(...rows.map((row) => row.costPerPage ?? 0)), maxCostPerPage);
+    const amounts = rows.map((row) => row.costPerPage);
+    assert.equal(Math.min(...amounts), minCostPerPage);
+    assert.equal(Math.max(...amounts), maxCostPerPage);
     const costs = rows.map(({ id, costPerPage }) => [id, costPerPage?.toFixed(4) ?? null]);
     assert.deepEqual(Object.fromEntries(costs), { ...prices, [unit === "words" ? "ocr" : "pulse"]: "0.0150" });
   }
 });
 
-test("small positive prices fill one dollar sign and larger prices retain fractional fills", () => {
-  assert.deepEqual(costSignFills(0, 1), [0, 0, 0, 0, 0]);
-  assert.deepEqual(costSignFills(0.01, 1), [1, 0, 0, 0, 0]);
-  assert.deepEqual(costSignFills(0.2, 1), [1, 0, 0, 0, 0]);
-  assert.deepEqual(costSignFills(0.5, 1), [1, 1, 0.5, 0, 0]);
-  assert.deepEqual(costSignFills(1, 1), [1, 1, 1, 1, 1]);
+test("cost signs range linearly from one to five across the observed prices", () => {
+  assert.deepEqual(costSignFills(0, 1, 9), [0, 0, 0, 0, 0]);
+  assert.deepEqual(costSignFills(1, 1, 9), [1, 0, 0, 0, 0]);
+  assert.deepEqual(costSignFills(4, 1, 9), [1, 1, 0.5, 0, 0]);
+  assert.deepEqual(costSignFills(5, 1, 9), [1, 1, 1, 0, 0]);
+  assert.deepEqual(costSignFills(9, 1, 9), [1, 1, 1, 1, 1]);
+  assert.deepEqual(costSignFills(1, 1, 1), [1, 0, 0, 0, 0]);
 });
 
 test("Pulse and Claude keep their ribbon colors across scoring units", () => {

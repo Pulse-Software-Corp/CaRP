@@ -25,7 +25,9 @@ const costPerPageUSD: Record<string, number> = {
   nemotron: 8.740157 / attemptedPages,
 };
 
-export const maxCostPerPage = Math.max(...Object.values(costPerPageUSD));
+const prices = Object.values(costPerPageUSD);
+export const minCostPerPage = Math.min(...prices);
+export const maxCostPerPage = Math.max(...prices);
 
 type Provider = (typeof results.wordProviders)[number] | (typeof results.blockProviders)[number];
 
