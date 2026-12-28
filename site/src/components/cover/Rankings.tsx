@@ -39,7 +39,8 @@ function CostHeader() {
       <span>USD/page</span>
       {open && (
         <div className="ca-cost-note">
-          Five dollar signs represent ${maxCostPerPage.toFixed(4)} per page. Select a provider to see its cost.
+          Every nonzero price shows at least one full dollar sign. Five represent ${maxCostPerPage.toFixed(4)}
+          {" "}per page. Select a provider to see its exact price.
           <p>
             Pulse quotes {pulsePricePerPage * 100}¢ per page for both Ultra OCR and Ultra 3.
             For the five language models, we divide each run’s cost, including retries and failures,

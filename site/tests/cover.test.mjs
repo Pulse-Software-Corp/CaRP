@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import results from "../src/data/results.json" with { type: "json" };
 import { loadCalibration, models, loadSeries, maxCostPerPage } from "../src/components/cover/data.ts";
-import { at, calibrationBucket, parserKey, rankRows, ribbonColor, stepPaths, toggleParser } from "../src/components/cover/figureSeries.ts";
+import { at, calibrationBucket, costSignFills, parserKey, rankRows, ribbonColor, stepPaths, toggleParser } from "../src/components/cover/figureSeries.ts";
 
 const [calibration, series] = await Promise.all([loadCalibration(), loadSeries()]);
 
@@ -20,6 +20,14 @@ test("ribbons use the Pulse per-page price and the language model costs from Tab
     const costs = rows.map(({ id, costPerPage }) => [id, costPerPage?.toFixed(4) ?? null]);
     assert.deepEqual(Object.fromEntries(costs), { ...prices, [unit === "words" ? "ocr" : "pulse"]: "0.0150" });
   }
+});
+
+test("small positive prices fill one dollar sign and larger prices retain fractional fills", () => {
+  assert.deepEqual(costSignFills(0, 1), [0, 0, 0, 0, 0]);
+  assert.deepEqual(costSignFills(0.01, 1), [1, 0, 0, 0, 0]);
+  assert.deepEqual(costSignFills(0.2, 1), [1, 0, 0, 0, 0]);
+  assert.deepEqual(costSignFills(0.5, 1), [1, 1, 0.5, 0, 0]);
+  assert.deepEqual(costSignFills(1, 1), [1, 1, 1, 1, 1]);
 });
 
 test("Pulse and Claude keep their ribbon colors across scoring units", () => {
