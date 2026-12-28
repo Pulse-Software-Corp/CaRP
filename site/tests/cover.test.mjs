@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import results from "../src/data/results.json" with { type: "json" };
-import { loadCalibration, models, loadSeries } from "../src/components/cover/data.ts";
+import { loadCalibration, models, loadSeries, maxCostPerPage } from "../src/components/cover/data.ts";
 import { at, calibrationBucket, parserKey, rankRows, ribbonColor, stepPaths, toggleParser } from "../src/components/cover/figureSeries.ts";
 
 const [calibration, series] = await Promise.all([loadCalibration(), loadSeries()]);
@@ -11,6 +11,15 @@ test("ribbon pins and plot styles keep their parser across scoring units", () =>
   assert.deepEqual(keys(models.words), keys(models.blocks));
   assert.deepEqual(keys(series.words), keys(series.blocks));
   assert.deepEqual(keys(series.words), keys(series.similarity));
+});
+
+test("ribbon costs per attempted page match Table 3 for both scoring units", () => {
+  const prices = { gpt: "0.1109", claude: "0.3170", kimi: "0.1856", deepseek: "0.0122", nemotron: "0.0136" };
+  for (const [unit, rows] of Object.entries(models)) {
+    assert.equal(Math.max(...rows.map((row) => row.costPerPage ?? 0)), maxCostPerPage);
+    const costs = rows.map(({ id, costPerPage }) => [id, costPerPage?.toFixed(4) ?? null]);
+    assert.deepEqual(Object.fromEntries(costs), { ...prices, [unit === "words" ? "ocr" : "pulse"]: null });
+  }
 });
 
 test("Pulse and Claude keep their ribbon colors across scoring units", () => {
